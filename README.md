@@ -168,11 +168,23 @@ See [LICENSE](LICENSE) file for full license text.
 - Claim you made it
 - Distribute it without giving credit to moau-prog
 - Relicense it under different terms
+- **Remove or modify the "by moau-prog" watermark**
 
 Any modifications or redistributions MUST:
 - Include this copyright notice
 - Be licensed under GPL-3.0
 - Give appropriate credit to the original author
+- **Keep the author watermark intact**
+
+### ⚠️ IMPORTANT: Author Watermark Protection
+
+This theme includes a **protected author watermark** ("by moau-prog") that appears for 5 seconds at the bottom of the login screen. This watermark:
+- **MUST NOT be removed or modified** - it's required by the GPL-3.0 license
+- Is protected by copyright law
+- Includes technical protection against removal
+- Logs violations to system console
+
+See [COPYRIGHT_NOTICE.txt](COPYRIGHT_NOTICE.txt) for full details.
 
 ---
 

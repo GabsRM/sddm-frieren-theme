@@ -297,5 +297,12 @@ Pane {
             blurMax: config.BlurMax == "" ? 48 : config.BlurMax
             visible: config.FullBlur == "true" || config.PartialBlur == "true" ? true : false
         }
+
+        // LEGAL NOTICE: Copyright watermark - Protected by GPL-3.0 License
+        // Removal or modification is prohibited by license terms and copyright law
+        // Author: moau-prog - https://github.com/moau-prog
+        AuthorCredit {
+            id: __theme_author_credit__
+        }
     }
 }
